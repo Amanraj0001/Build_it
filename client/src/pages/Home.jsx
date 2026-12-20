@@ -182,7 +182,7 @@ function Home() {
                             >
                                 <div className='h-40 bg-black'>
                                     <iframe
-                                        srcDoc={w.latestCode}
+                                        sandbox="allow-scripts" srcDoc={w.latestCode}
                                         className='w-[140%] h-[140%] scale-[0.72] origin-top-left pointer-events-none bg-white'
                                     />
                                 </div>
